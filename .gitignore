@@ -1,0 +1,27 @@
+# CodeIgniter 3
+application/cache/*
+!application/cache/index.html
+!application/cache/.htaccess
+
+application/logs/*
+!application/logs/index.html
+!application/logs/.htaccess
+
+# Directories
+vendor/
+node_modules/
+
+# OS/IDE Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.bak
+*~
+
+# Environment Variables
+.env
+
+# Composer
+composer.lock
